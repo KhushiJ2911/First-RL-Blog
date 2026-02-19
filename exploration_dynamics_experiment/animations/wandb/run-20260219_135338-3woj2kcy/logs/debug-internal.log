@@ -1,0 +1,12 @@
+{"time":"2026-02-19T13:53:38.1870333+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.1"}
+{"time":"2026-02-19T13:53:39.4847892+05:30","level":"INFO","msg":"stream: created new stream","id":"3woj2kcy"}
+{"time":"2026-02-19T13:53:39.4847892+05:30","level":"INFO","msg":"handler: started","stream_id":"3woj2kcy"}
+{"time":"2026-02-19T13:53:39.4885666+05:30","level":"INFO","msg":"stream: started","id":"3woj2kcy"}
+{"time":"2026-02-19T13:53:39.4885666+05:30","level":"INFO","msg":"sender: started","stream_id":"3woj2kcy"}
+{"time":"2026-02-19T13:53:39.4885666+05:30","level":"INFO","msg":"writer: started","stream_id":"3woj2kcy"}
+{"time":"2026-02-19T13:53:57.5225564+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T13:53:58.0245227+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-19T13:53:58.0385687+05:30","level":"INFO","msg":"stream: closing","id":"3woj2kcy"}
+{"time":"2026-02-19T13:53:58.0385687+05:30","level":"INFO","msg":"handler: closed","stream_id":"3woj2kcy"}
+{"time":"2026-02-19T13:53:58.042068+05:30","level":"INFO","msg":"sender: closed","stream_id":"3woj2kcy"}
+{"time":"2026-02-19T13:53:58.042068+05:30","level":"INFO","msg":"stream: closed","id":"3woj2kcy"}

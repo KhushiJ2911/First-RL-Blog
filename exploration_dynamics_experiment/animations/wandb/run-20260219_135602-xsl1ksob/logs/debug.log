@@ -1,0 +1,21 @@
+2026-02-19 13:56:02,270 INFO    MainThread:28468 [wandb_init.py:setup_run_log_directory():717] Logging user logs to C:\Users\Khushi\Desktop\RL Blog\exploration_dynamics_experiment\animations\wandb\run-20260219_135602-xsl1ksob\logs\debug.log
+2026-02-19 13:56:02,271 INFO    MainThread:28468 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to C:\Users\Khushi\Desktop\RL Blog\exploration_dynamics_experiment\animations\wandb\run-20260219_135602-xsl1ksob\logs\debug-internal.log
+2026-02-19 13:56:02,271 INFO    MainThread:28468 [wandb_init.py:init():844] calling init triggers
+2026-02-19 13:56:02,271 INFO    MainThread:28468 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2026-02-19 13:56:02,273 INFO    MainThread:28468 [wandb_init.py:init():892] starting backend
+2026-02-19 13:56:02,273 INFO    MainThread:28468 [wandb_init.py:init():895] sending inform_init request
+2026-02-19 13:56:02,280 INFO    MainThread:28468 [wandb_init.py:init():903] backend started and connected
+2026-02-19 13:56:02,283 INFO    MainThread:28468 [wandb_init.py:init():973] updated telemetry
+2026-02-19 13:56:02,289 INFO    MainThread:28468 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-02-19 13:56:04,321 INFO    MainThread:28468 [wandb_init.py:init():1042] starting run threads in backend
+2026-02-19 13:56:04,953 INFO    MainThread:28468 [wandb_run.py:_console_start():2529] atexit reg
+2026-02-19 13:56:04,953 INFO    MainThread:28468 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-02-19 13:56:04,954 INFO    MainThread:28468 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-02-19 13:56:04,955 INFO    MainThread:28468 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-02-19 13:56:04,956 INFO    MainThread:28468 [wandb_init.py:init():1082] run started, returning control to user process
+2026-02-19 13:56:04,976 INFO    MainThread:28468 [wandb_run.py:_finish():2295] finishing run jaiswalkhushi2911-coep-technological-university-/rl-blog-exploration-dynamics/xsl1ksob
+2026-02-19 13:56:04,977 INFO    MainThread:28468 [wandb_run.py:_atexit_cleanup():2494] got exitcode: 0
+2026-02-19 13:56:04,980 INFO    MainThread:28468 [wandb_run.py:_restore():2476] restore
+2026-02-19 13:56:04,981 INFO    MainThread:28468 [wandb_run.py:_restore():2482] restore done
+2026-02-19 13:56:11,668 INFO    MainThread:28468 [wandb_run.py:_footer_sync_info():3871] logging synced files

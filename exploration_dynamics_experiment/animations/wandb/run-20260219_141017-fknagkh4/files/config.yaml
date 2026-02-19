@@ -1,0 +1,90 @@
+_wandb:
+    value:
+        cli_version: 0.24.1
+        e:
+            3f62zuy0gag4wio9fs9jrcx7oet21x5z:
+                args:
+                    - --episodes
+                    - "3000"
+                    - --seeds
+                    - "0"
+                    - "1"
+                    - "2"
+                    - "3"
+                    - "4"
+                    - --schedules
+                    - fast_decay
+                    - slow_decay
+                    - constant
+                    - --project
+                    - rl-blog-exploration-dynamics
+                    - --checkpoints
+                    - "0"
+                    - "100"
+                    - "500"
+                    - "1500"
+                    - "2999"
+                    - --out-dir
+                    - C:\Users\Khushi\Desktop\RL Blog\exploration_dynamics_experiment\outputs\exp3\metrics
+                codePath: Desktop\RL Blog\exploration_dynamics_experiment\animations\train_taxi_q.py
+                codePathLocal: train_taxi_q.py
+                cpu_count: 12
+                cpu_count_logical: 16
+                cudaVersion: "12.5"
+                disk:
+                    /:
+                        total: "213738917888"
+                        used: "191643561984"
+                email: ramdhanikc23.rai@coeptech.ac.in
+                executable: C:\Program Files\Python312\python.exe
+                gpu: NVIDIA GeForce RTX 3050 4GB Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 2560
+                      memoryTotal: "4294967296"
+                      name: NVIDIA GeForce RTX 3050 4GB Laptop GPU
+                      uuid: GPU-7e567a45-ee6b-0475-7724-90903ca2d5a1
+                host: LAPTOP-MO8PQADD
+                memory:
+                    total: "16833724416"
+                os: Windows-11-10.0.26200-SP0
+                program: C:\Users\Khushi\Desktop\RL Blog\exploration_dynamics_experiment\animations\train_taxi_q.py
+                python: CPython 3.12.5
+                root: C:\Users\Khushi\Desktop\RL Blog\exploration_dynamics_experiment\animations
+                startedAt: "2026-02-19T08:40:17.916555Z"
+                writerId: 3f62zuy0gag4wio9fs9jrcx7oet21x5z
+        m: []
+        python_version: 3.12.5
+        t:
+            "3":
+                - 2
+                - 13
+                - 15
+                - 16
+                - 62
+            "4": 3.12.5
+            "5": 0.24.1
+            "8":
+                - 3
+                - 2
+            "12": 0.24.1
+            "13": windows-amd64
+algo:
+    value: q_learning
+alpha:
+    value: 0.1
+env_name:
+    value: Taxi-v3
+episodes:
+    value: 3000
+epsilon_min:
+    value: 0.01
+epsilon_start:
+    value: 1
+gamma:
+    value: 0.99
+schedule_type:
+    value: fast_decay
+seed:
+    value: 2

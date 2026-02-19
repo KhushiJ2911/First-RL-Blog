@@ -1,0 +1,12 @@
+{"time":"2026-02-19T11:07:06.0153413+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.1"}
+{"time":"2026-02-19T11:07:06.509284+05:30","level":"INFO","msg":"stream: created new stream","id":"ng6njezt"}
+{"time":"2026-02-19T11:07:06.5098378+05:30","level":"INFO","msg":"handler: started","stream_id":"ng6njezt"}
+{"time":"2026-02-19T11:07:06.5120769+05:30","level":"INFO","msg":"stream: started","id":"ng6njezt"}
+{"time":"2026-02-19T11:07:06.5120769+05:30","level":"INFO","msg":"sender: started","stream_id":"ng6njezt"}
+{"time":"2026-02-19T11:07:06.5120769+05:30","level":"INFO","msg":"writer: started","stream_id":"ng6njezt"}
+{"time":"2026-02-19T11:07:11.8685413+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T11:07:12.2694781+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-19T11:07:12.2771168+05:30","level":"INFO","msg":"stream: closing","id":"ng6njezt"}
+{"time":"2026-02-19T11:07:12.2771168+05:30","level":"INFO","msg":"handler: closed","stream_id":"ng6njezt"}
+{"time":"2026-02-19T11:07:12.2801109+05:30","level":"INFO","msg":"sender: closed","stream_id":"ng6njezt"}
+{"time":"2026-02-19T11:07:12.2801109+05:30","level":"INFO","msg":"stream: closed","id":"ng6njezt"}

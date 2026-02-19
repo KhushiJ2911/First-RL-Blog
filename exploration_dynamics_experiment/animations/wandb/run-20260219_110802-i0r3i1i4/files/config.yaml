@@ -1,0 +1,64 @@
+_wandb:
+    value:
+        cli_version: 0.24.1
+        e:
+            0cdg2iopl5wbrbsy79jsuiou0wv1r0ke:
+                args:
+                    - --metrics-root
+                    - C:\Users\Khushi\Desktop\RL Blog\exploration_dynamics_experiment\outputs\exp3\metrics
+                    - --gif-root
+                    - C:\Users\Khushi\Desktop\RL Blog\exploration_dynamics_experiment\outputs\exp3\gifs
+                    - --schedules
+                    - fast_decay
+                    - slow_decay
+                    - constant
+                    - --seeds
+                    - "0"
+                    - "1"
+                    - "2"
+                    - "3"
+                    - "4"
+                    - --project
+                    - rl-blog-exploration-dynamics
+                codePath: Desktop\RL Blog\exploration_dynamics_experiment\animations\make_entropy_animation.py
+                codePathLocal: make_entropy_animation.py
+                cpu_count: 12
+                cpu_count_logical: 16
+                cudaVersion: "12.5"
+                disk:
+                    /:
+                        total: "213738917888"
+                        used: "190915870720"
+                email: ramdhanikc23.rai@coeptech.ac.in
+                executable: C:\Program Files\Python312\python.exe
+                gpu: NVIDIA GeForce RTX 3050 4GB Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 2560
+                      memoryTotal: "4294967296"
+                      name: NVIDIA GeForce RTX 3050 4GB Laptop GPU
+                      uuid: GPU-7e567a45-ee6b-0475-7724-90903ca2d5a1
+                host: LAPTOP-MO8PQADD
+                memory:
+                    total: "16833724416"
+                os: Windows-11-10.0.26200-SP0
+                program: C:\Users\Khushi\Desktop\RL Blog\exploration_dynamics_experiment\animations\make_entropy_animation.py
+                python: CPython 3.12.5
+                root: C:\Users\Khushi\Desktop\RL Blog\exploration_dynamics_experiment\animations
+                startedAt: "2026-02-19T05:38:02.776015Z"
+                writerId: 0cdg2iopl5wbrbsy79jsuiou0wv1r0ke
+        m: []
+        python_version: 3.12.5
+        t:
+            "3":
+                - 2
+                - 13
+                - 15
+            "4": 3.12.5
+            "5": 0.24.1
+            "8":
+                - 3
+                - 2
+            "12": 0.24.1
+            "13": windows-amd64

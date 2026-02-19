@@ -1,0 +1,24 @@
+{"time":"2026-02-19T12:03:05.1298309+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.1"}
+{"time":"2026-02-19T12:03:06.4394564+05:30","level":"INFO","msg":"stream: created new stream","id":"lixfg9lj"}
+{"time":"2026-02-19T12:03:06.4401705+05:30","level":"INFO","msg":"handler: started","stream_id":"lixfg9lj"}
+{"time":"2026-02-19T12:03:06.4431322+05:30","level":"INFO","msg":"stream: started","id":"lixfg9lj"}
+{"time":"2026-02-19T12:03:06.4431322+05:30","level":"INFO","msg":"sender: started","stream_id":"lixfg9lj"}
+{"time":"2026-02-19T12:03:06.4431322+05:30","level":"INFO","msg":"writer: started","stream_id":"lixfg9lj"}
+{"time":"2026-02-19T12:03:21.331775+05:30","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":4690}
+{"time":"2026-02-19T12:03:21.331775+05:30","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":6}
+{"time":"2026-02-19T12:03:22.0381054+05:30","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":5191}
+{"time":"2026-02-19T12:03:22.0441433+05:30","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":21}
+{"time":"2026-02-19T12:03:23.1007641+05:30","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":6054}
+{"time":"2026-02-19T12:03:23.1027752+05:30","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":15}
+{"time":"2026-02-19T12:03:24.1816048+05:30","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":6897}
+{"time":"2026-02-19T12:03:24.1832018+05:30","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":18}
+{"time":"2026-02-19T12:03:24.5713011+05:30","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":7188}
+{"time":"2026-02-19T12:03:24.5718096+05:30","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2026-02-19T12:03:25.0968717+05:30","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":7605}
+{"time":"2026-02-19T12:03:25.0988801+05:30","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":6}
+{"time":"2026-02-19T12:03:27.945579+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T12:03:28.6581865+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-19T12:03:28.6702712+05:30","level":"INFO","msg":"stream: closing","id":"lixfg9lj"}
+{"time":"2026-02-19T12:03:28.6702712+05:30","level":"INFO","msg":"handler: closed","stream_id":"lixfg9lj"}
+{"time":"2026-02-19T12:03:28.6707809+05:30","level":"INFO","msg":"sender: closed","stream_id":"lixfg9lj"}
+{"time":"2026-02-19T12:03:28.6707809+05:30","level":"INFO","msg":"stream: closed","id":"lixfg9lj"}

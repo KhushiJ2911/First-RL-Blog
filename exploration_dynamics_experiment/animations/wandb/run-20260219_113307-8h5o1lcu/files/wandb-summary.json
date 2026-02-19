@@ -1,0 +1,1 @@
+{"episode":2999,"summary/final_entropy_mean":0.24933621970979836,"train/return":5,"_step":2999,"epsilon":0.04976215615419035,"summary/final_100_return_mean":5.96,"_wandb":{"runtime":22},"_timestamp":1.7714810119632287e+09,"policy/entropy_mean":0.23932416635442066,"train/steps":16,"policy/greedy_action_ratio":1,"_runtime":22}

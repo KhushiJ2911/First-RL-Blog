@@ -1,0 +1,21 @@
+2026-02-19 12:06:46,712 INFO    MainThread:21664 [wandb_init.py:setup_run_log_directory():717] Logging user logs to C:\Users\Khushi\Desktop\RL Blog\exploration_dynamics_experiment\animations\wandb\run-20260219_120646-moqps1tm\logs\debug.log
+2026-02-19 12:06:46,712 INFO    MainThread:21664 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to C:\Users\Khushi\Desktop\RL Blog\exploration_dynamics_experiment\animations\wandb\run-20260219_120646-moqps1tm\logs\debug-internal.log
+2026-02-19 12:06:46,712 INFO    MainThread:21664 [wandb_init.py:init():844] calling init triggers
+2026-02-19 12:06:46,712 INFO    MainThread:21664 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'env_name': 'Taxi-v3', 'algo': 'q_learning', 'alpha': 0.1, 'gamma': 0.99, 'episodes': 3000, 'seed': 3, 'schedule_type': 'constant', 'epsilon_start': 1.0, 'epsilon_min': 0.01, '_wandb': {}}
+2026-02-19 12:06:46,712 INFO    MainThread:21664 [wandb_init.py:init():892] starting backend
+2026-02-19 12:06:46,712 INFO    MainThread:21664 [wandb_init.py:init():895] sending inform_init request
+2026-02-19 12:06:46,718 INFO    MainThread:21664 [wandb_init.py:init():903] backend started and connected
+2026-02-19 12:06:46,720 INFO    MainThread:21664 [wandb_init.py:init():973] updated telemetry
+2026-02-19 12:06:46,726 INFO    MainThread:21664 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-02-19 12:06:48,660 INFO    MainThread:21664 [wandb_init.py:init():1042] starting run threads in backend
+2026-02-19 12:06:49,279 INFO    MainThread:21664 [wandb_run.py:_console_start():2529] atexit reg
+2026-02-19 12:06:49,279 INFO    MainThread:21664 [wandb_run.py:_redirect():2377] redirect: wrap_raw
+2026-02-19 12:06:49,279 INFO    MainThread:21664 [wandb_run.py:_redirect():2446] Wrapping output streams.
+2026-02-19 12:06:49,280 INFO    MainThread:21664 [wandb_run.py:_redirect():2469] Redirects installed.
+2026-02-19 12:06:49,283 INFO    MainThread:21664 [wandb_init.py:init():1082] run started, returning control to user process
+2026-02-19 12:07:05,072 INFO    MainThread:21664 [wandb_run.py:_finish():2295] finishing run jaiswalkhushi2911-coep-technological-university-/rl-blog-exploration-dynamics/moqps1tm
+2026-02-19 12:07:05,073 INFO    MainThread:21664 [wandb_run.py:_atexit_cleanup():2494] got exitcode: 0
+2026-02-19 12:07:05,074 INFO    MainThread:21664 [wandb_run.py:_restore():2476] restore
+2026-02-19 12:07:05,075 INFO    MainThread:21664 [wandb_run.py:_restore():2482] restore done
+2026-02-19 12:07:06,896 INFO    MainThread:21664 [wandb_run.py:_footer_sync_info():3871] logging synced files

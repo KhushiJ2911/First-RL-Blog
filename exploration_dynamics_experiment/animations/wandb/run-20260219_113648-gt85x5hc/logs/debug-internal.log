@@ -1,0 +1,12 @@
+{"time":"2026-02-19T11:36:48.4713279+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.1"}
+{"time":"2026-02-19T11:36:49.6795046+05:30","level":"INFO","msg":"stream: created new stream","id":"gt85x5hc"}
+{"time":"2026-02-19T11:36:49.6800152+05:30","level":"INFO","msg":"handler: started","stream_id":"gt85x5hc"}
+{"time":"2026-02-19T11:36:49.6859167+05:30","level":"INFO","msg":"stream: started","id":"gt85x5hc"}
+{"time":"2026-02-19T11:36:49.6859167+05:30","level":"INFO","msg":"writer: started","stream_id":"gt85x5hc"}
+{"time":"2026-02-19T11:36:49.6859167+05:30","level":"INFO","msg":"sender: started","stream_id":"gt85x5hc"}
+{"time":"2026-02-19T11:37:08.2018102+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T11:37:08.8191835+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-19T11:37:08.8350053+05:30","level":"INFO","msg":"stream: closing","id":"gt85x5hc"}
+{"time":"2026-02-19T11:37:08.8350053+05:30","level":"INFO","msg":"handler: closed","stream_id":"gt85x5hc"}
+{"time":"2026-02-19T11:37:08.837016+05:30","level":"INFO","msg":"sender: closed","stream_id":"gt85x5hc"}
+{"time":"2026-02-19T11:37:08.837016+05:30","level":"INFO","msg":"stream: closed","id":"gt85x5hc"}

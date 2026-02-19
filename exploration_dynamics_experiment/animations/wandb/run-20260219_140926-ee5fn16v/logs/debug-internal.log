@@ -1,0 +1,12 @@
+{"time":"2026-02-19T14:09:29.5397975+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.1"}
+{"time":"2026-02-19T14:09:31.3154457+05:30","level":"INFO","msg":"stream: created new stream","id":"ee5fn16v"}
+{"time":"2026-02-19T14:09:31.3154457+05:30","level":"INFO","msg":"handler: started","stream_id":"ee5fn16v"}
+{"time":"2026-02-19T14:09:31.318846+05:30","level":"INFO","msg":"stream: started","id":"ee5fn16v"}
+{"time":"2026-02-19T14:09:31.318846+05:30","level":"INFO","msg":"writer: started","stream_id":"ee5fn16v"}
+{"time":"2026-02-19T14:09:31.318846+05:30","level":"INFO","msg":"sender: started","stream_id":"ee5fn16v"}
+{"time":"2026-02-19T14:09:51.0519273+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T14:09:55.3750763+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-19T14:09:55.3943222+05:30","level":"INFO","msg":"stream: closing","id":"ee5fn16v"}
+{"time":"2026-02-19T14:09:55.3943222+05:30","level":"INFO","msg":"handler: closed","stream_id":"ee5fn16v"}
+{"time":"2026-02-19T14:09:55.3979787+05:30","level":"INFO","msg":"sender: closed","stream_id":"ee5fn16v"}
+{"time":"2026-02-19T14:09:55.3979787+05:30","level":"INFO","msg":"stream: closed","id":"ee5fn16v"}

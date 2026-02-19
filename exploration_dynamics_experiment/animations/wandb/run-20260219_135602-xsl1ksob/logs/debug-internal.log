@@ -1,0 +1,12 @@
+{"time":"2026-02-19T13:56:02.2815032+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.1"}
+{"time":"2026-02-19T13:56:03.7741639+05:30","level":"INFO","msg":"stream: created new stream","id":"xsl1ksob"}
+{"time":"2026-02-19T13:56:03.778717+05:30","level":"INFO","msg":"handler: started","stream_id":"xsl1ksob"}
+{"time":"2026-02-19T13:56:03.780814+05:30","level":"INFO","msg":"stream: started","id":"xsl1ksob"}
+{"time":"2026-02-19T13:56:03.780814+05:30","level":"INFO","msg":"writer: started","stream_id":"xsl1ksob"}
+{"time":"2026-02-19T13:56:03.780814+05:30","level":"INFO","msg":"sender: started","stream_id":"xsl1ksob"}
+{"time":"2026-02-19T13:56:11.1414255+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T13:56:11.6572082+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-19T13:56:11.6740702+05:30","level":"INFO","msg":"stream: closing","id":"xsl1ksob"}
+{"time":"2026-02-19T13:56:11.6740702+05:30","level":"INFO","msg":"handler: closed","stream_id":"xsl1ksob"}
+{"time":"2026-02-19T13:56:11.6914442+05:30","level":"INFO","msg":"sender: closed","stream_id":"xsl1ksob"}
+{"time":"2026-02-19T13:56:11.6914442+05:30","level":"INFO","msg":"stream: closed","id":"xsl1ksob"}

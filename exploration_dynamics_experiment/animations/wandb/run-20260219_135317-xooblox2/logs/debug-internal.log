@@ -1,0 +1,12 @@
+{"time":"2026-02-19T13:53:17.4035832+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.1"}
+{"time":"2026-02-19T13:53:18.6696227+05:30","level":"INFO","msg":"stream: created new stream","id":"xooblox2"}
+{"time":"2026-02-19T13:53:18.6696227+05:30","level":"INFO","msg":"handler: started","stream_id":"xooblox2"}
+{"time":"2026-02-19T13:53:18.6733091+05:30","level":"INFO","msg":"stream: started","id":"xooblox2"}
+{"time":"2026-02-19T13:53:18.6733091+05:30","level":"INFO","msg":"sender: started","stream_id":"xooblox2"}
+{"time":"2026-02-19T13:53:18.6733091+05:30","level":"INFO","msg":"writer: started","stream_id":"xooblox2"}
+{"time":"2026-02-19T13:53:37.0272126+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T13:53:37.428415+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-19T13:53:37.4465411+05:30","level":"INFO","msg":"stream: closing","id":"xooblox2"}
+{"time":"2026-02-19T13:53:37.4465411+05:30","level":"INFO","msg":"handler: closed","stream_id":"xooblox2"}
+{"time":"2026-02-19T13:53:37.4520333+05:30","level":"INFO","msg":"sender: closed","stream_id":"xooblox2"}
+{"time":"2026-02-19T13:53:37.4520333+05:30","level":"INFO","msg":"stream: closed","id":"xooblox2"}

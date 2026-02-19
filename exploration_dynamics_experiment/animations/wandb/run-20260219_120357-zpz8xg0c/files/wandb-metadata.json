@@ -1,0 +1,60 @@
+{
+  "os":  "Windows-11-10.0.26200-SP0",
+  "python":  "CPython 3.12.5",
+  "startedAt":  "2026-02-19T06:33:57.372821Z",
+  "args":  [
+    "--episodes",
+    "3000",
+    "--seeds",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "--schedules",
+    "fast_decay",
+    "slow_decay",
+    "constant",
+    "--project",
+    "rl-blog-exploration-dynamics",
+    "--checkpoints",
+    "0",
+    "100",
+    "500",
+    "1500",
+    "2999",
+    "--out-dir",
+    "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics"
+  ],
+  "program":  "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\animations\\train_taxi_q.py",
+  "codePath":  "Desktop\\RL Blog\\exploration_dynamics_experiment\\animations\\train_taxi_q.py",
+  "codePathLocal":  "train_taxi_q.py",
+  "email":  "ramdhanikc23.rai@coeptech.ac.in",
+  "root":  "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\animations",
+  "host":  "LAPTOP-MO8PQADD",
+  "executable":  "C:\\Program Files\\Python312\\python.exe",
+  "cpu_count":  12,
+  "cpu_count_logical":  16,
+  "gpu":  "NVIDIA GeForce RTX 3050 4GB Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "213738917888",
+      "used":  "191199617024"
+    }
+  },
+  "memory":  {
+    "total":  "16833724416"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 3050 4GB Laptop GPU",
+      "memoryTotal":  "4294967296",
+      "cudaCores":  2560,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-7e567a45-ee6b-0475-7724-90903ca2d5a1"
+    }
+  ],
+  "cudaVersion":  "12.5",
+  "writerId":  "6c7to6dbuqnce2t72rhev6phoz9rkrs5"
+}

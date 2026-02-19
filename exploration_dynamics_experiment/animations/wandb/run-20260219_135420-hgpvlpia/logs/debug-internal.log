@@ -1,0 +1,12 @@
+{"time":"2026-02-19T13:54:20.8865287+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.1"}
+{"time":"2026-02-19T13:54:22.1397686+05:30","level":"INFO","msg":"stream: created new stream","id":"hgpvlpia"}
+{"time":"2026-02-19T13:54:22.1402792+05:30","level":"INFO","msg":"handler: started","stream_id":"hgpvlpia"}
+{"time":"2026-02-19T13:54:22.1449159+05:30","level":"INFO","msg":"stream: started","id":"hgpvlpia"}
+{"time":"2026-02-19T13:54:22.1449159+05:30","level":"INFO","msg":"writer: started","stream_id":"hgpvlpia"}
+{"time":"2026-02-19T13:54:22.1454234+05:30","level":"INFO","msg":"sender: started","stream_id":"hgpvlpia"}
+{"time":"2026-02-19T13:54:42.0621764+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T13:54:42.5705088+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-19T13:54:42.5848851+05:30","level":"INFO","msg":"stream: closing","id":"hgpvlpia"}
+{"time":"2026-02-19T13:54:42.5848851+05:30","level":"INFO","msg":"handler: closed","stream_id":"hgpvlpia"}
+{"time":"2026-02-19T13:54:42.5870816+05:30","level":"INFO","msg":"sender: closed","stream_id":"hgpvlpia"}
+{"time":"2026-02-19T13:54:42.5870816+05:30","level":"INFO","msg":"stream: closed","id":"hgpvlpia"}

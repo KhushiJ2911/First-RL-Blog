@@ -1,0 +1,12 @@
+{"time":"2026-02-19T12:04:43.5520245+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.1"}
+{"time":"2026-02-19T12:04:44.753619+05:30","level":"INFO","msg":"stream: created new stream","id":"powrat9g"}
+{"time":"2026-02-19T12:04:44.7541315+05:30","level":"INFO","msg":"handler: started","stream_id":"powrat9g"}
+{"time":"2026-02-19T12:04:44.7576245+05:30","level":"INFO","msg":"stream: started","id":"powrat9g"}
+{"time":"2026-02-19T12:04:44.7582578+05:30","level":"INFO","msg":"writer: started","stream_id":"powrat9g"}
+{"time":"2026-02-19T12:04:44.7582578+05:30","level":"INFO","msg":"sender: started","stream_id":"powrat9g"}
+{"time":"2026-02-19T12:05:07.3855358+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T12:05:08.0551101+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-19T12:05:08.0719852+05:30","level":"INFO","msg":"stream: closing","id":"powrat9g"}
+{"time":"2026-02-19T12:05:08.0726847+05:30","level":"INFO","msg":"handler: closed","stream_id":"powrat9g"}
+{"time":"2026-02-19T12:05:08.0732726+05:30","level":"INFO","msg":"sender: closed","stream_id":"powrat9g"}
+{"time":"2026-02-19T12:05:08.0732726+05:30","level":"INFO","msg":"stream: closed","id":"powrat9g"}

@@ -1,0 +1,12 @@
+{"time":"2026-02-19T12:07:58.4520492+05:30","level":"INFO","msg":"stream: starting","core version":"0.24.1"}
+{"time":"2026-02-19T12:08:00.0979247+05:30","level":"INFO","msg":"stream: created new stream","id":"gxtcksx1"}
+{"time":"2026-02-19T12:08:00.1112796+05:30","level":"INFO","msg":"handler: started","stream_id":"gxtcksx1"}
+{"time":"2026-02-19T12:08:00.1308529+05:30","level":"INFO","msg":"sender: started","stream_id":"gxtcksx1"}
+{"time":"2026-02-19T12:08:00.1308529+05:30","level":"INFO","msg":"writer: started","stream_id":"gxtcksx1"}
+{"time":"2026-02-19T12:08:00.1308529+05:30","level":"INFO","msg":"stream: started","id":"gxtcksx1"}
+{"time":"2026-02-19T12:08:05.7851317+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-19T12:08:06.2465409+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-02-19T12:08:06.2701456+05:30","level":"INFO","msg":"stream: closing","id":"gxtcksx1"}
+{"time":"2026-02-19T12:08:06.2701456+05:30","level":"INFO","msg":"handler: closed","stream_id":"gxtcksx1"}
+{"time":"2026-02-19T12:08:06.277419+05:30","level":"INFO","msg":"sender: closed","stream_id":"gxtcksx1"}
+{"time":"2026-02-19T12:08:06.277419+05:30","level":"INFO","msg":"stream: closed","id":"gxtcksx1"}
