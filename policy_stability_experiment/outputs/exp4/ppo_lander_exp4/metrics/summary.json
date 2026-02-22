@@ -1,0 +1,6 @@
+{
+  "total_timesteps": 120832,
+  "num_train_episodes": 360,
+  "num_eval_points": 12,
+  "best_eval_mean_reward": 101.17028599999999
+}

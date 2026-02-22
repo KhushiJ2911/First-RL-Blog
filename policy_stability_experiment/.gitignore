@@ -1,0 +1,5 @@
+wandb/
+outputs/exp4/smoke_test/
+outputs/**/tb/
+*.pyc
+__pycache__/
