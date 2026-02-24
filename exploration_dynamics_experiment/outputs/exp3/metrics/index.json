@@ -1,0 +1,122 @@
+[
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed0",
+    "schedule_type": "fast_decay",
+    "seed": 0,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed0\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed0\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed0\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed1",
+    "schedule_type": "fast_decay",
+    "seed": 1,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed1\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed1\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed1\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed2",
+    "schedule_type": "fast_decay",
+    "seed": 2,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed2\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed2\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed2\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed3",
+    "schedule_type": "fast_decay",
+    "seed": 3,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed3\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed3\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed3\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed4",
+    "schedule_type": "fast_decay",
+    "seed": 4,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed4\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed4\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\fast_decay_seed4\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed0",
+    "schedule_type": "slow_decay",
+    "seed": 0,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed0\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed0\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed0\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed1",
+    "schedule_type": "slow_decay",
+    "seed": 1,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed1\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed1\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed1\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed2",
+    "schedule_type": "slow_decay",
+    "seed": 2,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed2\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed2\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed2\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed3",
+    "schedule_type": "slow_decay",
+    "seed": 3,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed3\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed3\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed3\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed4",
+    "schedule_type": "slow_decay",
+    "seed": 4,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed4\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed4\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\slow_decay_seed4\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed0",
+    "schedule_type": "constant",
+    "seed": 0,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed0\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed0\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed0\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed1",
+    "schedule_type": "constant",
+    "seed": 1,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed1\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed1\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed1\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed2",
+    "schedule_type": "constant",
+    "seed": 2,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed2\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed2\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed2\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed3",
+    "schedule_type": "constant",
+    "seed": 3,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed3\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed3\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed3\\q_final.npy"
+  },
+  {
+    "run_dir": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed4",
+    "schedule_type": "constant",
+    "seed": 4,
+    "metrics_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed4\\metrics.npz",
+    "checkpoints_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed4\\checkpoints.npz",
+    "q_final_path": "C:\\Users\\Khushi\\Desktop\\RL Blog\\exploration_dynamics_experiment\\outputs\\exp3\\metrics\\constant_seed4\\q_final.npy"
+  }
+]

@@ -175,3 +175,4 @@ This is the point of the experiment:
 3. You should track periodic evaluation and checkpoint behavior, not only training return.
 
 In short: **deep RL policies often improve in bursts, regress, and recover; they do not improve monotonically.**
+

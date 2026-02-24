@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Experiment logs/artifacts not needed in git
+**/wandb/
+**/tb/
+
+# Local virtual envs
+venv/
+.venv/
+
+# Keep only finalized policy-stability runs
+policy_stability_experiment/outputs/exp4/*_online/
