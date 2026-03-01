@@ -23,4 +23,4 @@ This repository contains 4 reinforcement learning experiments used in the blog.
 ## Blog
 
 Final blog is published on HackMD and backed by the code/artifacts in this repo.
-Blog [link]{https://hackmd.io/@TVSokkwlRzSyZ22QjIUs4w/HJ1QPUbOWx}
+Blog [link](https://hackmd.io/@TVSokkwlRzSyZ22QjIUs4w/HJ1QPUbOWx)
